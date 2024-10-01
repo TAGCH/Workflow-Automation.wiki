@@ -50,6 +50,13 @@ Each iteration starts on Monday and ends on Sunday.
 We will communicate through project discord server.
 In a case of urgency, Phone call to notify and schedule meeting will be need.
 ## Technology and tolls
+- JavaScript for coding language
+- React for user interface library
+- Bootstrap for front-end frame work
+- Node.js for development server
+- IDE of each member choice
+- Discord for communication
+
 
 
 ## Milestones
