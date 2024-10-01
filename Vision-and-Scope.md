@@ -6,15 +6,15 @@
 **Author**: Pisit Aussawaniratsai  
 **Revision Date**: 16/9/2024
 
-### 1. Problem Statement
+## 1. Problem Statement
 
-#### 1.1 Background
+### 1.1 Background
 
 The rise of automation in modern workplaces has driven the need for tools that streamline repetitive tasks and improve productivity. Power Automate is a popular tool that allows users to create automated workflows between applications and services to synchronize files, get notifications, collect data, and more. However, its complexity and broad feature set can be overwhelming for small teams or individual users with specific needs. Additionally, licensing costs and a steep learning curve can deter potential users who require a simpler solution.
 
 The proposed product aims to fill this gap by providing a lightweight, web-based automation tool designed for small teams or individual users. This tool will offer essential automation features with a user-friendly interface, reducing the time and effort required to create and manage workflows.
 
-#### 1.2 Stakeholders and Their Needs
+### 1.2 Stakeholders and Their Needs
 
 | Stakeholder            | Major Interests                                   | Value                                             |
 |------------------------|---------------------------------------------------|---------------------------------------------------|
@@ -25,11 +25,11 @@ The proposed product aims to fill this gap by providing a lightweight, web-based
 
 The primary beneficiaries are small business owners and team leaders. Developers and individual users will also benefit from automation without extensive technical knowledge.
 
-#### 1.3 Users or Customers
+### 1.3 Users or Customers
 
 Primary users will include small business owners, team leaders, and individual users who need automation but find existing solutions too complex or expensive. The proposed product offers a more intuitive and focused solution.
 
-#### 1.4 Existing Solutions and Opportunity
+### 1.4 Existing Solutions and Opportunity
 
 Existing solutions like Power Automate, Zapier, and Integromat offer extensive automation but often come with high costs and complexity. The opportunity lies in creating a simpler, more affordable automation tool that focuses on essential features and integrates easily with common APIs.
 
@@ -37,13 +37,13 @@ Existing solutions like Power Automate, Zapier, and Integromat offer extensive a
 - **Zapier**: The new app will focus on core API integrations for small teams.
 - **Integromat**: The new app offers a simplified visual interface without the steep learning curve.
 
-### 2. Vision of the Solution
+## 2. Vision of the Solution
 
-#### 2.1 Vision Statement
+### 2.1 Vision Statement
 
 The proposed product is a web-based workflow automation tool designed to simplify routine tasks for small teams and individual users. It offers a user-friendly interface, essential automation features, and easy integration with common APIs, enabling users to streamline work processes without complexity or high costs.
 
-#### 2.2 Major Features
+### 2.2 Major Features
 
 - **User Authentication**:
   - Simple, secure login.
@@ -69,7 +69,7 @@ The proposed product is a web-based workflow automation tool designed to simplif
   - Manage workflows: view, edit, delete.
   - Access recent workflow execution history.
 
-#### 2.3 Features Not Developed
+### 2.3 Features Not Developed
 
 - **Advanced Customization**:
   - No custom scripting or complex conditional logic.
@@ -78,15 +78,15 @@ The proposed product is a web-based workflow automation tool designed to simplif
   - Rarely used APIs won’t be supported initially.
   - Social media automation is excluded from the first release.
 
-#### 2.4 Risks
+### 2.4 Risks
 
 - **Technical Challenges**: Integrating multiple APIs may pose difficulties.
 - **Time Constraints**: The development timeline may result in incomplete or rushed features.
 - **User Adoption**: Convincing users to adopt the new tool over established solutions could be challenging.
 
-### 3. Example Scenarios
+## 3. Example Scenarios
 
-#### Scenario 1: Automated Daily Status Reports
+### Scenario 1: Automated Daily Status Reports
 
 - **User**: Project manager
 - **Action**: Send a daily status report to the team.
@@ -101,7 +101,7 @@ The proposed product is a web-based workflow automation tool designed to simplif
 - Ensures timely updates.
 - Reduces manual effort.
 
-#### Scenario 2: Confirmation Email for New Sign-Ups
+### Scenario 2: Confirmation Email for New Sign-Ups
 
 - **User**: Event organizer
 - **Action**: Send a confirmation email to new event registrants.
@@ -116,7 +116,7 @@ The proposed product is a web-based workflow automation tool designed to simplif
 - Automates the confirmation process.
 - Provides immediate acknowledgment.
 
-#### Scenario 3: Monthly Newsletter Distribution
+### Scenario 3: Monthly Newsletter Distribution
 
 - **User**: Marketing coordinator
 - **Action**: Send out a monthly newsletter.
@@ -131,7 +131,7 @@ The proposed product is a web-based workflow automation tool designed to simplif
 - Automates newsletter distribution.
 - Ensures consistency and timeliness.
 
-#### Scenario 4: Reminder Emails for Upcoming Deadlines
+### Scenario 4: Reminder Emails for Upcoming Deadlines
 
 - **User**: Team leader
 - **Action**: Send reminder emails about upcoming deadlines.
@@ -146,13 +146,13 @@ The proposed product is a web-based workflow automation tool designed to simplif
 - Keeps team members aware of deadlines.
 - Reduces missed deadlines.
 
-### 4. References
+## 4. References
 
 1. Microsoft Power Automate. Retrieved August 27, 2024, from [https://powerautomate.microsoft.com](https://powerautomate.microsoft.com)
 2. Zapier Inc. Retrieved August 27, 2024, from [https://zapier.com](https://zapier.com)
 3. Google Developers. Retrieved September 14, 2024, from [https://developers.google.com/apps-script](https://developers.google.com/apps-script)
 
-### 5. Revision and Feedback History
+## 5. Revision and Feedback History
 
 | Name  | Date     | Description |
 |-------|----------|-------------|
