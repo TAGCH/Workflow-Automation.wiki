@@ -20,7 +20,7 @@ Project documents include:
 - Summary of Retrospectives
 - Software design documents
 
-## Iterations
+## Workflow
 
 ## Meetings
 |Topic|Meeting Time|Note|
