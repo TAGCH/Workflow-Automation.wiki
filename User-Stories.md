@@ -1,4 +1,4 @@
-**Google Sheets contain user stories**: [Link to google sheet](https://docs.google.com/spreadsheets/d/1Qv4Kgc_dOKQT-qHHWTy6iP5AiAo_rvD5e9Aj49_MBRM/edit?usp=sharing)
+**Google Sheets contain user stories**: [Link to Google Sheets](https://docs.google.com/spreadsheets/d/1Qv4Kgc_dOKQT-qHHWTy6iP5AiAo_rvD5e9Aj49_MBRM/edit?usp=sharing)
 
 | Title  | User Stories      | Acceptance Criteria | Priority | Estimate  |
 |--------|-------------------|---------------------|:--------:|:---------:|
