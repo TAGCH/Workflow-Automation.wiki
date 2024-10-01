@@ -47,7 +47,7 @@ Each iteration starts on Monday and ends on Sunday.
 
 
 ## Communication
-We will communicate through project discord server.<br>
+We will communicate through project Discord server.<br>
 In a case of urgency, Phone call to notify and schedule meeting will be need.
 ## Technology and tolls
 - JavaScript for coding language
