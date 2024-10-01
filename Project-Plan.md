@@ -26,7 +26,7 @@ Project documents include:
 |Topic|Meeting Time|Note|
 |---|----|----|
 |Weekly Meeting|Monday|Meeting for discussion about project. What will we add, drop? What will we change from original plan?|
-|Daily Scrum|4 PM (daily)|Update each other progress through short daily meeting.|
+|Daily Scrum|4 PM (daily)|Update each other progress through short daily update message in discord server.|
 |Emergency Meeting|Not Specified|In case there are problem that need to be address immediately.|
 |Retrospective|Sunday|Meeting for discussion on progress of iteration. What went wrong? What can be improve?|
 
