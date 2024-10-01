@@ -2,9 +2,23 @@ Project Development Plan
 
 ## Statement of Work
 
+The project will produce a web application designed to simplify the automation of routine tasks for small teams and individual users that satisfied the requirements specified in [[Requirements]]. The application will be developed using react framework
+
 ## Development Process
 
+Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
+
 ## Project Documents
+
+Project documents and technical documents are stored in the project wiki on GitHub.
+
+Project documents include:
+- [[Project Plan]]
+- [[Requirements]]
+- [[Vision and Scope]] statement
+- Iteration Plan for each iteration
+- Summary of Retrospectives
+- Software design documents
 
 ## Iterations
 
