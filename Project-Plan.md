@@ -49,3 +49,9 @@ In a case of urgency, Phone call to notify and schedule meeting will be need.
 
 
 ## Milestones
+
+| Iteration | Milestone |
+|:---------:|-----------|
+|     1     | (to be added later)|
+|     2     | (to be added later)|
+|     -     |                    |
