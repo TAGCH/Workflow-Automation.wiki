@@ -8,7 +8,6 @@ The project will produce a web application designed to simplify the automation o
 
 Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
 
-
 ## Workflow
 Each iteration starts on Monday and ends on Sunday. 
 
@@ -34,19 +33,17 @@ Each iteration starts on Monday and ends on Sunday.
 |Emergency Meeting|Not Specified|In case there are problem that need to be address immediately.|
 |Retrospective|Sunday|Meeting for discussion on progress of iteration. What went wrong? What can be improve?|
 
-
 ## Communication
 We will communicate through project Discord server.<br>
 In a case of urgency, Phone call to notify and schedule meeting will be need.
+
 ## Technology and Tools
-- JavaScript for coding language
-- React for user interface library
-- Bootstrap for front-end frame work
-- Node.js for development server
-- IDE of each member choice
-- Discord for communication
-
-
+- **Coding Language**: Python
+- **User Interface Library**: React (or Vue.js)
+- **Front-End Framework**: Bootstrap (or Tailwind CSS)
+- **Development Server**: Flask (for Python-based back-end) or Node.js (if you choose JavaScript for the back-end)
+- **IDE**: Each team member can choose their preferred IDE (e.g., Visual Studio Code, PyCharm, or Atom)
+- **Communication**: Discord for team communication
 
 ## Milestones
 
