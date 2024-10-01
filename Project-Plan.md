@@ -11,3 +11,7 @@ Project Development Plan
 ## Meetings
 
 ## Communication
+
+## Technology and tolls
+
+## Milestones
