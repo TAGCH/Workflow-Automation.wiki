@@ -1,5 +1,3 @@
-Welcome to the Workflow-Automation wiki!
-
 # Project Documentation
 
 - [[Vision and Scope]]
