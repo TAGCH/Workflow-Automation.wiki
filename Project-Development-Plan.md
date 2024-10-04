@@ -39,7 +39,7 @@ In a case of urgency, Phone call to notify and schedule meeting will be need.
 
 ## Technology and Tools
 - **Coding Language**: Python
-- **User Interface Library**: React (or Vue.js)
+- **User Interface Library**: React
 - **Front-End Framework**: Bootstrap (or Tailwind CSS)
 - **Development Server**: FastAPI
 - **IDE**: Each team member can choose their preferred IDE (e.g., Visual Studio Code, PyCharm, or Atom)
