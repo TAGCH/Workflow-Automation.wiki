@@ -1,11 +1,5 @@
 # Workflow Automation
 
-## Vision and Scope for Workflow Automation
-
-**Project Name**: Workflow Automation  
-**Author**: Pisit Aussawaniratsai  
-**Revision Date**: 16/9/2024
-
 ## 1. Problem Statement
 
 ### 1.1 Background
