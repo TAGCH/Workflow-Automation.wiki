@@ -158,3 +158,5 @@ The proposed product is a web-based workflow automation tool designed to simplif
 | Pisit | 14/9/24  | Added example workflows and figures. |
 | Sirin | 16/9/24  | Final feedback with additional questions and suggestions. |
 
+[Vision and Scope Docs](https://docs.google.com/document/d/1bkid4DuUEVvUOlZlwN-5G6HXH3dDwOP_L2NB2wT2V-k/edit?usp=sharing)
+
