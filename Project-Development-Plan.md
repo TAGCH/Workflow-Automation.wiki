@@ -42,7 +42,7 @@ In a case of urgency, Phone call to notify and schedule meeting will be need.
 - **User Interface Library**: React
 - **Front-End Framework**: Bootstrap
 - **Development Server**: FastAPI
-- **IDE**: Each team member can choose their preferred IDE (e.g., Visual Studio Code, PyCharm, or Atom)
+- **IDE**: Each team member can choose their preferred IDE (e.g., Visual Studio Code, PyCharm)
 - **Communication**: Discord for team communication
 
 ## Milestones
