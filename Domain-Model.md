@@ -3,7 +3,7 @@
 
 The model show relationships between these five classes as follows.
 
-- User: create one or more workflows objects  
+- User: create one or more Workflow objects  
 - Workflow: create a Trigger object  
 - Trigger: choose the mode for implementing the action (such as set the timer to execute the action)  
 - Action: execute the action according to trigger fixated datetime (Sending mails and updating excel files)  
