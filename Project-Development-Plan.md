@@ -49,6 +49,6 @@ In a case of urgency, Phone call to notify and schedule meeting will be need.
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | Set up project|
-|     2     | (to be added later)|
+|     1     | Set up project and document |
+|     2     | User Authentication and Workflow Creation |
 |     -     |                    |
