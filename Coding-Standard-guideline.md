@@ -1,5 +1,11 @@
 **This wiki page contain a coding standard for this project.**
 
+## Branch Naming
+* Example:
+  ```
+  frontend-workflow-creation
+  ```
+
 ## Names
 * variable: snake_case(lower_case_with_underscore) or UPPER_CASE_WITH_UNDERSCORE
 * class name: PascalCase
