@@ -1,0 +1,1 @@
+![UseCase Diagram](https://github.com/TAGCH/Workflow-Automation/blob/main/images_for_document/Workflow-Automate-UseCase.drawio.png)
