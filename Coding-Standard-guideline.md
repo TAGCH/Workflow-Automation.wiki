@@ -88,3 +88,7 @@ Component and Pages names should follow PascalCase.
 ```
 WorkflowPage.js
 ```
+
+```
+const WorkflowPage = () => { ... };
+```
