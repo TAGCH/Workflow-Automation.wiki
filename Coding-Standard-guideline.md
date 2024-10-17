@@ -64,8 +64,27 @@ class BankAccount:
     """
 ```
 
-## **Style checker**
+## **Style Checker**
 ```
 1. PyLint : checking code according to PEP8
 2. Flake8 : is coding style for Django Framework
+```
+
+## JavaScript Naming Conventions
+
+- Variables and Functions:
+
+Use camelCase for variable and function names.
+```
+let workflowStatus = 'active';
+const handleUserLogin = () => { ... };
+```
+Avoid abbreviations unless they are widely understood (e.g., id, URL).
+
+- React Components and Pages:
+
+Component and Pages names should follow PascalCase.
+
+```
+WorkflowPage.js
 ```
