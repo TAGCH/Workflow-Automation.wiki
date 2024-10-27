@@ -6,7 +6,7 @@ The project will produce a web application designed to simplify the automation o
 
 ## Development Process
 
-Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
+Development will use an iterative process. Each iteration has a length of one week starting on Monday and ending on Sunday.
 
 ## Workflow
 Each iteration starts on Monday and ends on Sunday. 
