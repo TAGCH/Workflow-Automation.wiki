@@ -51,4 +51,5 @@ In a case of urgency, Phone call to notify and schedule meeting will be need.
 |:---------:|-----------|
 |     1     | Set up project and document |
 |     2     | User Authentication and Workflow Creation |
-|     -     |                    |
+|     3     | Integrate the Gmail API and enhance the import feature |
+|     4     | Clear up any remaining work and errors add test. |
