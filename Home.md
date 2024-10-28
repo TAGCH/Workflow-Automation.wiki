@@ -7,7 +7,7 @@
 - [[User Stories]]
 - [[Domain Model]]
 - [[Use Case Diagram]]
-- [Grantt Chart](https://docs.google.com/spreadsheets/d/1Qv4Kgc_dOKQT-qHHWTy6iP5AiAo_rvD5e9Aj49_MBRM/edit?gid=1251234173#gid=1251234173)
+- [Gantt Chart](https://docs.google.com/spreadsheets/d/1Qv4Kgc_dOKQT-qHHWTy6iP5AiAo_rvD5e9Aj49_MBRM/edit?gid=1251234173#gid=1251234173)
 
 # Iteration Plan
 - [[Iteration 1 Plan]]
