@@ -10,7 +10,7 @@
   - Created workflows must automatically perform actions when the specified trigger event occurs (e.g., time schedule).
 
 - **API Integrations**
-  - **Gmail**: The system must allow users to integrate their Gmail account to trigger workflows when new emails arrive.
+  - **Gmail**: The system must allow users to send emails based on sender info.
   - **Google Sheets**: Users must be able to automate data entry into Google Sheets, including adding, modifying, or deleting rows based on triggers.
 
 - **Execution Monitoring**
