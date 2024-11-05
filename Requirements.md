@@ -19,14 +19,13 @@
 
 - **Dashboard Management**
   - The system should provide a dashboard for authenticated users to view, edit, or delete workflows.
-  - Workflow execution history should be accessible for review.
-
-- **Export and Import Functions**
-  - Users should be able to export created workflows and workflow data to their devices for local use.
-  - The system must allow users to import data from Excel files to be used in workflows.
 
 - **Save Workflows**
   - Users should be able to save workflows and re-edit them later.
+
+- **(Optional) Export and Import Functions**
+  - Users should be able to export created workflows and workflow data to their devices for local use.
+  - The system must allow users to import data from Excel files to be used in workflows.
 
 ## Non-Functional Requirements
 
