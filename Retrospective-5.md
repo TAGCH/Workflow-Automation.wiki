@@ -21,7 +21,7 @@
 - What did i do well?
   - Update all tests for backend up to date.
 - What did i have to improve?
-  - Cannot complete some function.
+  - Cannot complete some functions.
 - What team doing well?
   - Cooperation.
 - What team have to improve?
