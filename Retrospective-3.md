@@ -35,7 +35,7 @@
   - Retrospective meetings.
 - What team have to improve?
   - Communication on objectives.
-## Thanakorn
+## Tanakorn
 - What did i do well?
   - My part conflict with others and slowing the team down.
 - What did i have to improve?
