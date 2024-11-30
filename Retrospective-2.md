@@ -35,7 +35,7 @@
   - Being punctual with milestone
 - What team have to improve?
   - Retospective meeting
-## Thanakorn
+## Tanakorn
 - What did i do well?
   - Import feature update database.
 - What did i have to improve?
