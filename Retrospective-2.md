@@ -34,7 +34,7 @@
 - What team doing well?
   - Being punctual with milestone
 - What team have to improve?
-  - Retospective meeting
+  - Retrospective meeting
 ## Tanakorn
 - What did i do well?
   - Import feature update database.
@@ -43,4 +43,4 @@
 - What team doing well?
   - Being punctual with milestone
 - What team have to improve?
-  - Retospective meeting
+  - Retrospective meeting
