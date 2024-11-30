@@ -35,7 +35,7 @@
   - Punctual meeting.
 - What team have to improve?
   - Deciding roles for members.
-## Thanakorn
+## Tanakorn
 - What did i do well?
   - Import feature.
 - What did i have to improve?
