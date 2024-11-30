@@ -35,7 +35,7 @@
   - Their part of assignment.
 - What team have to improve?
   - Communicate more frequently, Using git flow properly.
-## Thanakorn
+## Tanakorn
 - What did i do well?
   - Fix error from my part last iteration.
 - What did i have to improve?
