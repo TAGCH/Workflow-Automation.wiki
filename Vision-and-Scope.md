@@ -14,7 +14,6 @@ The proposed product aims to fill this gap by providing a lightweight, web-based
 |------------------------|---------------------------------------------------|---------------------------------------------------|
 | Small Business Owners   | Automating routine tasks to save time and reduce errors. | Increased productivity, efficiency, and cost savings. |
 | Team Leaders            | Simplifying workflow management for their teams.  | Improved team productivity, streamlined processes. |
-| Developers              | Integrating the tool with existing systems via APIs. | Automating new tasks, reducing manual work.        |
 | Individual Users        | Automating personal or work-related tasks easily. | Improved usability compared to complex tools.      |
 
 The primary beneficiaries are small business owners and team leaders. Developers and individual users will also benefit from automation without extensive technical knowledge.
