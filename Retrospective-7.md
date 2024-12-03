@@ -23,7 +23,7 @@
 - What did i have to improve?
   - I'm running out of energy, so I need to force my self to be back on track.
 - What team doing well?
-  - 
+  - Bug fix.
 - What team have to improve?
   - Keep tracking work and issue.
 ## Chamarak
