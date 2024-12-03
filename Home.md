@@ -17,6 +17,7 @@
 - [[Iteration 5 Plan]]
 - [[Iteration 6 Plan]]
 - [[Iteration 7 Plan]]
+- [[Iteration 8 Plan]]
 
 # Retrospective
 - [[Retrospective 1]]
@@ -24,3 +25,6 @@
 - [[Retrospective 3]]
 - [[Retrospective 4]]
 - [[Retrospective 5]]
+- [[Retrospective 6]]
+- [[Retrospective 7]]
+- [[Retrospective 8]]
