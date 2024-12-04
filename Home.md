@@ -35,3 +35,5 @@ You can see our software process artifact and project document below in this pag
 - [[Retrospective 8]]
 
 # Presentation Document
+- [Interim Demo](https://docs.google.com/presentation/d/1Xh0gs8Fu-ACMxWkeGdC4HsxVV-gQVrD7/edit?usp=sharing&ouid=110732072440733089802&rtpof=true&sd=true)
+- [Final Presentation 4 Dec 2024](https://docs.google.com/presentation/d/13kfsZqCKOzBORa4iDefBP3k_Cdi6BsH8hDDOsD3_JBc/edit?usp=sharing)
