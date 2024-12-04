@@ -1,3 +1,7 @@
+Welcome to Workflow Automation Wiki <br/>
+This is wiki containing documentation related to this project!<br/>
+You can see our software process artifact and project document below in this page
+
 # Workflow-Automation Documentation
 
 - [[Vision and Scope]]
@@ -29,3 +33,5 @@
 - [[Retrospective 6]]
 - [[Retrospective 7]]
 - [[Retrospective 8]]
+
+# Presentation Document
