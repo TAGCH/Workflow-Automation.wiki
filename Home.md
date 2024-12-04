@@ -8,7 +8,7 @@
 - [[Domain Model]]
 - [[Use Case Diagram]]
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/1Qv4Kgc_dOKQT-qHHWTy6iP5AiAo_rvD5e9Aj49_MBRM/edit?gid=1251234173#gid=1251234173)
-- [Presentation Slide](https://www.canva.com/design/DAGVb5oBRVI/rpolOtiNlvRLHEA1y_RTcg/edit?utm_content=DAGVb5oBRVI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Presentation Slide](https://www.canva.com/design/DAGYMo2U13E/bM-xtZFEeaHc-UTRmRP7MA/edit)
 
 # Iteration Plan
 - [[Iteration 1 Plan]]
