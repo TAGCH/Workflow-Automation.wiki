@@ -12,7 +12,7 @@ You can see our software process artifact and project document below in this pag
 - [[Domain Model]]
 - [[Use Case Diagram]]
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/1Qv4Kgc_dOKQT-qHHWTy6iP5AiAo_rvD5e9Aj49_MBRM/edit?gid=1251234173#gid=1251234173)
-- [Presentation Slide](https://www.canva.com/design/DAGYMo2U13E/bM-xtZFEeaHc-UTRmRP7MA/edit)
+- [Presentation Slide](https://drive.google.com/file/d/1thohKVOMlQgDP-EEECCyihfGA3N5NC3s/view?usp=sharing)
 
 # Iteration Plan
 - [[Iteration 1 Plan]]
